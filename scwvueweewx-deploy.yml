@@ -27,7 +27,7 @@ spec:
                 app: scwvueweewx
             topologyKey: kubernetes.io/hostname
       containers:
-      - image: jkozik/scwvueweewx.com:v1.0
+      - image: jkozik/scwvueweewx.com:v1.1
         name: scwvueweewx
         imagePullPolicy: IfNotPresent
         resources:
