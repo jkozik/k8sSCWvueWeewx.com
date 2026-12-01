@@ -3,7 +3,7 @@ WeeWX-based version of sancapweather.com (Saratoga templates fed by WeeWX instea
 Evolution of k8sSCWvue.com (deployment `scwvuecom`, left untouched). Ported from the Docker
 prototype at http://192.168.100.128:8087.
 
-- Image: jkozik/scwvueweewx.com:v1.0 (PHP 8.4.28, already patched for PHP2Shell, so no CVE ConfigMap)
+- Image: jkozik/scwvueweewx.com:v1.1 (PHP 8.4.28, already patched for PHP2Shell, so no CVE ConfigMap)
 - Deployment/Service: scwvueweewx (2 replicas, anti-affinity, NodePort port 80, readiness /wxstatus.php)
 - HTTPRoute: scwvueweewx-route -> new.sancapweather.com via weather-gateway (envoy-gateway-system, NodePort 30458)
 - PV/PVC: scwvueweewx-persistent-storage (ReadOnlyMany, mounted readOnly at /var/www/html/mount)
