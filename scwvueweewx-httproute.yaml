@@ -8,7 +8,8 @@ spec:
   - name: weather-gateway
     namespace: envoy-gateway-system
   hostnames:
-  - "new.sancapweather.com"
+  - "sancapweather.com"
+  - "www.sancapweather.com"
   rules:
   - matches:
     - path:
